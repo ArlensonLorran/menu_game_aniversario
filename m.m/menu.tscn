@@ -1,0 +1,528 @@
+[gd_scene format=3 uid="uid://cp7h6qi1xdbjk"]
+
+[ext_resource type="Script" uid="uid://b6xp5r0h0nbnh" path="res://scripts/Menu_Principal.cs" id="1_l48gv"]
+[ext_resource type="Texture2D" uid="uid://bdrvw57uaylrc" path="res://assets/Menu/backgroundMenu.png" id="2_ecwwl"]
+[ext_resource type="Texture2D" uid="uid://dlciiime6qa8" path="res://assets/Menu/titulo.png" id="3_kk3ma"]
+[ext_resource type="Texture2D" uid="uid://dusjrhlro0hpa" path="res://assets/Menu/componente1.png" id="3_nrnbx"]
+[ext_resource type="Texture2D" uid="uid://ct467kwjt2sfl" path="res://assets/Menu/componenteFIta.png" id="4_dwrpx"]
+[ext_resource type="Texture2D" uid="uid://nqc3wttdxcr8" path="res://assets/Menu/componente3.png" id="4_kk3ma"]
+[ext_resource type="FontFile" uid="uid://dm0lc3ql5e803" path="res://fonts/Chelsea_Market/ChelseaMarket-Regular.ttf" id="6_kk3ma"]
+[ext_resource type="Texture2D" uid="uid://vr2vvb2otgu3" path="res://assets/Menu/Config/backgroundConfig.png" id="8_h1wq0"]
+[ext_resource type="Texture2D" uid="uid://bu88ov6mkesni" path="res://assets/Menu/Config/Componente1.png" id="10_g7jxm"]
+[ext_resource type="AudioStream" uid="uid://c1myrkbrvylgu" path="res://assets/Menu/sonican-lo-fi-music-loop-sentimental-jazzy-love-473154.mp3" id="11_dwrpx"]
+[ext_resource type="Texture2D" uid="uid://cdjcnpsgewu7r" path="res://assets/Menu/Config/Componente3.png" id="11_gd0jp"]
+[ext_resource type="Texture2D" uid="uid://dx6q8bbjmr70x" path="res://assets/Menu/Config/Componente8.png" id="12_4ndjb"]
+[ext_resource type="Texture2D" uid="uid://c3aj2omq71inq" path="res://assets/Menu/Config/Componente6.png" id="13_3ls4m"]
+[ext_resource type="Texture2D" uid="uid://c21tcc6cn48el" path="res://assets/Menu/Config/Componente4.png" id="13_jspdm"]
+[ext_resource type="FontFile" uid="uid://diuhkon1nydiu" path="res://fonts/canda-tawa-maisfontes.beb3/canda-tawa.ttf" id="13_oxnod"]
+[ext_resource type="Texture2D" uid="uid://wsc01hmnojlv" path="res://assets/Menu/Config/Componente5.png" id="14_oxnod"]
+[ext_resource type="Texture2D" uid="uid://bfhcn2nepbtgy" path="res://assets/Menu/Config/Componente7.png" id="15_gd0jp"]
+
+[sub_resource type="Theme" id="Theme_h1wq0"]
+
+[sub_resource type="Theme" id="Theme_dwrpx"]
+default_font = ExtResource("6_kk3ma")
+
+[sub_resource type="Theme" id="Theme_jspdm"]
+default_font = ExtResource("6_kk3ma")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_4ndjb"]
+load_path = "res://.godot/imported/complemento2.png-d490572f1988b8d366bba453f68ca2f6.ctex"
+
+[node name="Menu" type="Control" unique_id=376004307]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l48gv")
+
+[node name="MenuInicial" type="VBoxContainer" parent="." unique_id=272194729]
+custom_minimum_size = Vector2(700, 500)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Complementos" type="Control" parent="MenuInicial" unique_id=1073189390]
+clip_contents = true
+custom_minimum_size = Vector2(0, 648)
+layout_mode = 2
+
+[node name="background" type="TextureRect" parent="MenuInicial/Complementos" unique_id=1995279789]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_ecwwl")
+
+[node name="complemento" type="TextureRect" parent="MenuInicial/Complementos" unique_id=1530166885]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.795
+anchor_top = 0.72
+anchor_right = 0.941
+anchor_bottom = 0.913
+texture = ExtResource("3_nrnbx")
+expand_mode = 1
+
+[node name="Title" type="TextureRect" parent="MenuInicial/Complementos" unique_id=1391044052]
+clip_contents = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.066
+anchor_top = 0.09
+anchor_right = 0.686
+anchor_bottom = 0.342
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+texture = ExtResource("3_kk3ma")
+expand_mode = 5
+
+[node name="Botoes" type="Control" parent="MenuInicial/Complementos" unique_id=1994834379]
+clip_contents = true
+custom_minimum_size = Vector2(0, 350)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="MenuInicial/Complementos/Botoes" unique_id=2088597363]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.037
+anchor_top = 0.259
+anchor_right = 0.3
+anchor_bottom = 0.755
+grow_vertical = 2
+texture = ExtResource("4_kk3ma")
+expand_mode = 1
+
+[node name="Fita2" type="TextureRect" parent="MenuInicial/Complementos/Botoes/TextureRect" unique_id=2100041620]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.22
+anchor_top = 0.692
+anchor_right = 0.324
+anchor_bottom = 0.811
+offset_left = -77.97308
+offset_top = 13.100006
+offset_right = 5.0269165
+offset_bottom = 95.100006
+texture = ExtResource("4_dwrpx")
+expand_mode = 1
+flip_h = true
+
+[node name="Fita" type="TextureRect" parent="MenuInicial/Complementos/Botoes/TextureRect" unique_id=786011378]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.026
+anchor_right = 0.176
+anchor_bottom = 0.026
+offset_left = -40.704002
+offset_top = 6.550003
+offset_right = 42.295998
+offset_bottom = 88.55
+texture = ExtResource("4_dwrpx")
+expand_mode = 1
+
+[node name="Jogar" type="Button" parent="MenuInicial/Complementos/Botoes/TextureRect" unique_id=1021791583 groups=["button"]]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.116
+anchor_top = 0.121
+anchor_right = 0.521
+anchor_bottom = 0.272
+rotation = -0.09424778
+size_flags_vertical = 4
+focus_mode = 0
+theme = SubResource("Theme_h1wq0")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_kk3ma")
+theme_override_font_sizes/font_size = 25
+text = "Jogar"
+flat = true
+
+[node name="Config" type="Button" parent="MenuInicial/Complementos/Botoes/TextureRect" unique_id=1509922519 groups=["button"]]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.209
+anchor_top = 0.243
+anchor_right = 0.785
+anchor_bottom = 0.331
+offset_right = -634.0
+offset_bottom = -359.0
+rotation = -0.09424778
+size_flags_vertical = 4
+theme = SubResource("Theme_dwrpx")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "Configurações"
+flat = true
+
+[node name="Galeria" type="Button" parent="MenuInicial/Complementos/Botoes/TextureRect" unique_id=896772213 groups=["button"]]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.226
+anchor_top = 0.388
+anchor_right = 0.502
+anchor_bottom = 0.431
+offset_top = -20.00003
+offset_right = 12.000015
+offset_bottom = 19.195953
+rotation = -0.09424778
+theme = SubResource("Theme_jspdm")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "Galeria"
+flat = true
+
+[node name="Creditos" type="Button" parent="MenuInicial/Complementos/Botoes/TextureRect" unique_id=321310020 groups=["button"]]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.244
+anchor_top = 0.521
+anchor_right = 0.564
+anchor_bottom = 0.56
+offset_top = -20.0
+offset_right = 12.0
+offset_bottom = -353.0
+rotation = -0.09424778
+theme = SubResource("Theme_jspdm")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "Créditos
+"
+flat = true
+
+[node name="Sair" type="Button" parent="MenuInicial/Complementos/Botoes/TextureRect" unique_id=1045698341 groups=["button"]]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.237
+anchor_top = 0.823
+anchor_right = 0.502
+anchor_bottom = 0.867
+offset_top = -20.00003
+offset_right = 11.999985
+offset_bottom = 6.020172
+rotation = -0.09424778
+theme = SubResource("Theme_jspdm")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "Sair :("
+flat = true
+
+[node name="MenuOpcoes" type="VBoxContainer" parent="." unique_id=1463264976]
+visible = false
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="Container" type="Control" parent="MenuOpcoes" unique_id=1110324196]
+clip_contents = true
+custom_minimum_size = Vector2(0, 648)
+layout_mode = 2
+
+[node name="background" type="TextureRect" parent="MenuOpcoes/Container" unique_id=454443506]
+custom_minimum_size = Vector2(1152, 648)
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("8_h1wq0")
+expand_mode = 1
+
+[node name="Nuvem2" type="TextureRect" parent="MenuOpcoes/Container" unique_id=1265256518]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.019
+anchor_top = 0.424
+anchor_right = 0.253
+anchor_bottom = 0.703
+texture = ExtResource("15_gd0jp")
+expand_mode = 1
+
+[node name="Nuvem3" type="TextureRect" parent="MenuOpcoes/Container" unique_id=531861798]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.509
+anchor_top = 0.629
+anchor_right = 0.625
+anchor_bottom = 0.78
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("15_gd0jp")
+expand_mode = 1
+
+[node name="TextureRect" type="TextureRect" parent="MenuOpcoes/Container" unique_id=49860904]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.092
+anchor_top = 0.137
+anchor_right = 0.602
+anchor_bottom = 0.927
+texture = SubResource("CompressedTexture2D_4ndjb")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Control" type="Control" parent="MenuOpcoes/Container/TextureRect" unique_id=275588050]
+clip_contents = true
+custom_minimum_size = Vector2(648, 648)
+layout_mode = 1
+anchor_left = 0.062
+anchor_top = 0.106
+anchor_right = 0.944
+anchor_bottom = 0.943
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 8
+
+[node name="Label" type="Label" parent="MenuOpcoes/Container/TextureRect/Control" unique_id=1591616748]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.371
+anchor_top = 0.229
+anchor_right = 0.371
+anchor_bottom = 0.279
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_kk3ma")
+theme_override_font_sizes/font_size = 24
+text = "Volume Geral"
+
+[node name="SliderSom" type="HSlider" parent="MenuOpcoes/Container/TextureRect/Control" unique_id=423125578]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.554
+anchor_top = 0.229
+anchor_right = 0.846
+anchor_bottom = 0.274
+size_flags_horizontal = 3
+size_flags_vertical = 4
+max_value = 1.0
+step = 0.05
+value = 0.5
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="MenuOpcoes/Container/TextureRect/Control/SliderSom" unique_id=453156374]
+position = Vector2(-306, -343)
+stream = ExtResource("11_dwrpx")
+autoplay = true
+max_polyphony = 2
+
+[node name="Label2" type="Label" parent="MenuOpcoes/Container/TextureRect/Control" unique_id=1831494401]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.295
+anchor_top = 0.365
+anchor_right = 0.295
+anchor_bottom = 0.365
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_kk3ma")
+theme_override_font_sizes/font_size = 24
+text = "Brilho"
+
+[node name="SliderBrilho" type="HSlider" parent="MenuOpcoes/Container/TextureRect/Control" unique_id=32307784]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.554
+anchor_top = 0.363
+anchor_right = 0.846
+anchor_bottom = 0.363
+size_flags_horizontal = 3
+size_flags_vertical = 4
+
+[node name="TextureRect" type="TextureRect" parent="MenuOpcoes/Container/TextureRect/Control" unique_id=1171816588]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.326
+anchor_top = 0.72
+anchor_right = 0.585
+anchor_bottom = 0.739
+offset_left = 19.0
+offset_top = -39.0
+offset_right = 39.0
+offset_bottom = 76.99997
+texture = ExtResource("11_gd0jp")
+expand_mode = 1
+
+[node name="Voltar" type="Button" parent="MenuOpcoes/Container/TextureRect/Control" unique_id=1047883341]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.489
+anchor_top = 0.767
+anchor_right = 0.489
+anchor_bottom = 0.767
+offset_left = -97.0
+offset_right = 97.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_kk3ma")
+theme_override_font_sizes/font_size = 21
+text = "Voltar"
+flat = true
+icon_alignment = 1
+expand_icon = true
+text_direction = 3
+
+[node name="TextureRect2" type="TextureRect" parent="MenuOpcoes/Container/TextureRect/Control" unique_id=600424650]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.099
+anchor_top = 0.193
+anchor_right = 0.165
+anchor_bottom = 0.261
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("12_4ndjb")
+expand_mode = 1
+
+[node name="TextureRect3" type="TextureRect" parent="MenuOpcoes/Container/TextureRect/Control" unique_id=1095930128]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.099
+anchor_top = 0.302
+anchor_right = 0.165
+anchor_bottom = 0.38
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("13_3ls4m")
+expand_mode = 1
+
+[node name="complemento1" type="TextureRect" parent="MenuOpcoes/Container" unique_id=2128433389]
+custom_minimum_size = Vector2(420, 0)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.089
+anchor_top = 0.073
+anchor_right = 0.4
+anchor_bottom = 0.217
+offset_left = -53.0
+offset_top = -39.0
+offset_right = 36.0
+offset_bottom = 38.0
+grow_horizontal = 2
+grow_vertical = 2
+rotation = -0.027925268
+texture = ExtResource("10_g7jxm")
+expand_mode = 1
+
+[node name="Fita" type="TextureRect" parent="MenuOpcoes/Container" unique_id=747372690]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.054
+anchor_top = 0.072
+anchor_right = 0.125
+anchor_bottom = 0.14
+offset_left = -39.0
+offset_top = -39.0
+offset_right = 19.0
+offset_bottom = 39.0
+texture = ExtResource("4_dwrpx")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="MenuOpcoes/Container" unique_id=2143808392]
+custom_minimum_size = Vector2(400, 150)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.08
+anchor_top = 0.111
+anchor_right = 0.382
+anchor_bottom = 0.201
+offset_left = -39.0
+offset_top = -58.0
+offset_right = 58.0
+offset_bottom = 50.0
+grow_vertical = 2
+rotation = -0.0837758
+size_flags_horizontal = 0
+size_flags_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_kk3ma")
+theme_override_font_sizes/font_size = 38
+text = "Configurações"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Bilhete" type="TextureRect" parent="MenuOpcoes/Container" unique_id=961720646]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.602
+anchor_top = 0.126
+anchor_right = 0.906
+anchor_bottom = 0.532
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("13_jspdm")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="MenuOpcoes/Container/Bilhete" unique_id=967929804]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.323
+anchor_top = 0.163
+anchor_right = 0.708
+anchor_bottom = 0.639
+offset_right = -18.0
+offset_bottom = -35.0
+rotation = 0.3159046
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("13_oxnod")
+theme_override_font_sizes/font_size = 23
+text = "Deixe as coisas
+do seu jeito.
+Tudo fica melhor 
+quando faz sentido 
+pra você."
+
+[node name="SmilleFace" type="TextureRect" parent="MenuOpcoes/Container" unique_id=1230939838]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.811
+anchor_top = 0.267
+anchor_right = 0.846
+anchor_bottom = 0.338
+offset_right = 40.0
+offset_bottom = 21.0
+rotation = 0.057595864
+texture = ExtResource("14_oxnod")
+expand_mode = 1
+
+[node name="Nuvem" type="TextureRect" parent="MenuOpcoes/Container" unique_id=559640375]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.689
+anchor_top = 0.364
+anchor_right = 0.942
+anchor_bottom = 0.625
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("15_gd0jp")
+expand_mode = 1
+
+[connection signal="pressed" from="MenuInicial/Complementos/Botoes/TextureRect/Jogar" to="." method="OnJogarPressed"]
+[connection signal="pressed" from="MenuInicial/Complementos/Botoes/TextureRect/Config" to="." method="OnOpcoesPressed"]
+[connection signal="pressed" from="MenuInicial/Complementos/Botoes/TextureRect/Sair" to="." method="OnSairPressed"]
+[connection signal="value_changed" from="MenuOpcoes/Container/TextureRect/Control/SliderSom" to="." method="OnSliderSomValueChanged"]
+[connection signal="pressed" from="MenuOpcoes/Container/TextureRect/Control/Voltar" to="." method="OnVoltarPressed"]
